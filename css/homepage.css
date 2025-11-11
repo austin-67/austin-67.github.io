@@ -1,0 +1,287 @@
+
+
+
+header {
+    background: black;
+    width: 100%;
+    max-width: 100%;
+    margin: 0px auto;
+    font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+    width: 100%;
+}
+
+.logo {
+    position: relative;
+    padding-left: 30px;
+}
+
+.container{
+  position:relative;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.wrapper .item{
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.wrapper .item .content{
+  color:black;
+  z-index:20;
+  width:100%;
+  margin: 0 auto;
+  padding: 0 20px 10px;
+  max-width: 1400px;
+  position:relative;
+  animation: fadeIn 1s forwards;
+}
+
+.item .content .subtitle{
+  font-size:1rem;
+  font-weight: normal;
+}
+
+.item .content .title{
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-top: 5px;
+  text-transform: uppercase;
+}
+
+.item .content .description{
+  margin-top:25px;
+  line-height:25px;
+  font-size: 1.5em
+}
+
+.item .content {
+  align-items:center;
+}
+
+
+main {
+  position: relative;
+  background-color: #353;
+  height: 100vh;
+  width: 100vw;
+  overflow:hidden;
+}
+
+.parallax {
+  pointer-events: none; 
+
+}
+
+.bg-img {
+  position: absolute;
+  width: 3500px;
+  top: calc(50% - 440px);
+  left: calc(50% + 1px);
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.fog-7 {
+  position: absolute;
+  z-index: 2;
+  width: 1900px;
+  top: calc(50% - 100px);
+  left: calc(50% + 300px);
+  transform: translate(-50%, -50%);
+}
+
+.mountain-10 {
+  position: absolute;
+  z-index: 3;
+  width: 892px;
+  top: 60%;
+  left: calc(50% + 230px);
+  transform: translate(-50%, -50%);
+}
+
+.fog-6 {
+  position: absolute;
+  z-index: 4;
+  width: 2100px;
+  top: 64%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.mountain-9 {
+  position: absolute;
+  z-index: 5;
+  width: 600px;
+  top: 70%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+}
+
+.mountain-8 {
+  position: absolute;
+  z-index: 6;
+  width: 900px;
+  top: 60%;
+  left: 35%;
+  transform: translate(-50%, -50%);
+}
+
+.fog-5 {
+  position: absolute;
+  z-index: 7;
+  width: 450px;
+  top: calc(50% - 200px);
+  left: calc(50% + 20px);
+  transform: translate(-50%, -50%);
+}
+
+.mountain-7 {
+  position: absolute;
+  z-index: 8;
+  width: 640px;
+  top: 65%;
+  left: 68%;
+  transform: translate(-50%, -50%);
+}
+
+.text{
+  position:absolute;
+  z-index: 9;
+  top: calc(50% - 150px);
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.text h2 {
+  font-weight: 100;
+  font-size: 6.5rem;
+  line-height: 0.32;
+}
+
+.text h1 {
+  font-weight: 800;
+  font-size: 8rem;
+  line-height: 0.32;
+}
+
+.mountain-6 {
+  position: absolute;
+  z-index: 10;
+  top: 5%;
+  left: 70%;
+  width: 500px;
+}
+
+.fog-4 {
+  position: absolute;
+  z-index: 11;
+  top: 40%;
+  left: 70%;
+  width: 600px;
+}
+
+.mountain-5 {
+  position: absolute;
+  z-index: 12;
+  top: 53%;
+  left: 40%;
+  width: 625px;
+}
+
+.fog-3 {
+  position: absolute;
+  z-index: 13;
+  width: 1800px;
+  top: calc(50% + 110px);
+  left: calc(50% - 15px);
+  transform: translate(-50%, -50%);
+}
+
+.mountain-4 {
+  position: absolute;
+  z-index: 14;
+  width: 900px;
+  top: calc(50% + 240px);
+  left: calc(50% - 480px);
+  transform: translate(-50%, -50%);
+}
+
+.mountain-3 {
+  position: absolute;
+  z-index: 15;
+  width: 450px;
+  top: 66%;
+  left: 93%;
+  transform: translate(-50%, -50%);
+}
+
+
+.fog-2 {
+  position: absolute;
+  z-index: 16;
+  width: 800px;
+  top: 85%;
+  left: calc(50% - 500px);
+  transform: translate(-50%, -50%);
+}
+
+.mountain-2 {
+  position: absolute;
+  z-index: 17;
+  width: 800px;
+  top: 66%;
+  left: 76%;
+  transform: translate(-50%, -50%);
+}
+
+.mountain-1 {
+  position: absolute;
+  z-index: 18;
+  width: 700px;
+  top: 60%;
+  left: 12%;
+  transform: translate(-50%, -50%);
+}
+
+.sun-rays {
+  position: absolute;
+  z-index: 19;
+  top: 0;
+  right: 0;
+  width: 600px;
+}
+
+.black-shadow {
+  position: absolute;
+  z-index:20;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+}
+
+.fog-1 {
+  position: absolute;
+  z-index: 21;
+  width: 2000px;
+  top: calc(100% - 355px);
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.vignette {
+  position: absolute;
+  z-index: 100;
+  width: 100%;
+  height: 100%;
+  top:0;
+  left: 0;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0) 65%, rgba(0,0,0,0.7));
+}

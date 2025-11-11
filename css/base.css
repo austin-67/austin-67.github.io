@@ -1,0 +1,74 @@
+@charset "utf-8";
+
+html {
+    height: 100%;
+    overflow: hidden;
+}
+
+body{
+  font-family: "Raleway", sans-serif;
+  margin: 0;
+  padding: 0;
+  perspective: 1px;
+  transform-style: preserve-3d;
+  background-color: black;
+  color: white;
+  overflow-x: hidden;
+  height: 100%;
+  width:100%;
+}
+
+svg{
+  width:25px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+header{
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 50px 1fr 50px;
+  grid-template-rows: 50px;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 100;
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+  
+}
+
+header .logo{
+  font-weight: bold;
+}
+
+header .menubar{
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  font-weight: 500; 
+}
+
+a {
+  text-decoration: none;
+  color: gray;
+  transition: .5s;
+}
+
+a:hover {
+  color: white;
+}
